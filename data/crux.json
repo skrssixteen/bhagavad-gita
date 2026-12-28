@@ -1,0 +1,187 @@
+{
+  "title": "Crux of the Bhagavad Gita",
+  "subtitle": "Timeless Philosophy Distilled Across 18 Chapters & 700 Verses",
+  "one_sentence_essence": "Act wholeheartedly according to your highest duty (swadharma) with an equal, unattached mind (samatva), grounded in knowledge of the eternal Self (atman), and offer the fruits of every action to the Divine.",
+  "pillars": [
+    {
+      "id": "nishkama-karma",
+      "title": "Nishkama Karma (Selfless Action)",
+      "sanskrit": "निष्काम कर्म",
+      "summary": "You have a right to perform your prescribed action alone, never to its fruits. Reject both outcome-anxiety and lazy inaction.",
+      "key_refs": [
+        "2.47",
+        "3.19",
+        "18.9"
+      ]
+    },
+    {
+      "id": "atman",
+      "title": "The Eternal Self (Atman)",
+      "sanskrit": "अविनाशी आत्मा",
+      "summary": "The body is temporary like worn-out garments; the conscious Self within cannot be cut by weapons, burned by fire, or destroyed by time.",
+      "key_refs": [
+        "2.20",
+        "2.22",
+        "2.23"
+      ]
+    },
+    {
+      "id": "samatva",
+      "title": "Samatva & Sthitaprajna (Equanimity)",
+      "sanskrit": "समत्व और स्थितप्रज्ञ",
+      "summary": "Evenness of mind in success and failure, praise and blame, pleasure and pain is the very definition of Yoga.",
+      "key_refs": [
+        "2.48",
+        "2.56",
+        "6.7"
+      ]
+    },
+    {
+      "id": "swadharma",
+      "title": "Swadharma (Authentic Duty)",
+      "sanskrit": "स्वधर्म",
+      "summary": "Better is one's own duty performed imperfectly than another's duty performed flawlessly. Alignment with one's nature sustains inner order.",
+      "key_refs": [
+        "3.35",
+        "18.47"
+      ]
+    },
+    {
+      "id": "three-yogas",
+      "title": "Harmony of Karma, Jnana & Bhakti",
+      "sanskrit": "कर्म · ज्ञान · भक्ति योग",
+      "summary": "Action purifies the heart (Karma), wisdom dissolves illusion (Jnana), and loving devotion anchors the soul (Bhakti) — three intertwined paths to one goal.",
+      "key_refs": [
+        "4.38",
+        "5.5",
+        "9.22",
+        "12.2"
+      ]
+    },
+    {
+      "id": "dhyana",
+      "title": "Mastery of the Mind (Dhyana Yoga)",
+      "sanskrit": "मनः संयम एवं ध्यान",
+      "summary": "The restless mind is your greatest friend when trained and your sharpest adversary when unrestrained. Steady practice (abhyasa) and detachment (vairagya) tame it.",
+      "key_refs": [
+        "6.5",
+        "6.6",
+        "6.35"
+      ]
+    },
+    {
+      "id": "gunas",
+      "title": "The Three Gunas",
+      "sanskrit": "सत्त्व · रजस् · तमस्",
+      "summary": "Nature operates through Sattva (clarity/harmony), Rajas (drive/restlessness), and Tamas (inertia/confusion). Spiritual maturity lies in cultivating Sattva and rising beyond all three.",
+      "key_refs": [
+        "14.5",
+        "14.22",
+        "17.3"
+      ]
+    },
+    {
+      "id": "sharanagati",
+      "title": "Saranagati (Fearless Surrender)",
+      "sanskrit": "शरणागति",
+      "summary": "After examining every argument, reason, and duty, act in trust and release existential guilt and fear to the Supreme.",
+      "key_refs": [
+        "18.63",
+        "18.66",
+        "18.78"
+      ]
+    }
+  ],
+  "key_verses_by_chapter": [
+    {
+      "chapter": 1,
+      "verse": 28,
+      "theme": "The Crisis of Moral Grief — Arjuna lays down his bow"
+    },
+    {
+      "chapter": 2,
+      "verse": 47,
+      "theme": "Nishkama Karma — Right to action, not its fruits"
+    },
+    {
+      "chapter": 3,
+      "verse": 19,
+      "theme": "Selfless Action — Perform duty without attachment"
+    },
+    {
+      "chapter": 4,
+      "verse": 7,
+      "theme": "Avatara — Renewal of Dharma in every age"
+    },
+    {
+      "chapter": 5,
+      "verse": 10,
+      "theme": "Lotus Leaf — Unstained action offered to the Infinite"
+    },
+    {
+      "chapter": 6,
+      "verse": 5,
+      "theme": "Self-Mastery — Lift yourself by your own mind"
+    },
+    {
+      "chapter": 7,
+      "verse": 7,
+      "theme": "The Thread — Everything rests on the Divine like pearls on a string"
+    },
+    {
+      "chapter": 8,
+      "verse": 7,
+      "theme": "Remember & Act — Hold awareness while engaged in life"
+    },
+    {
+      "chapter": 9,
+      "verse": 22,
+      "theme": "Yogakshema — Grace sustains the steadfast devotee"
+    },
+    {
+      "chapter": 10,
+      "verse": 20,
+      "theme": "Immanence — The Self seated in the heart of all beings"
+    },
+    {
+      "chapter": 11,
+      "verse": 33,
+      "theme": "Nimitta Matra — Arise and act as an instrument of justice"
+    },
+    {
+      "chapter": 12,
+      "verse": 13,
+      "theme": "True Devotee — Free from malice, friendly and compassionate to all"
+    },
+    {
+      "chapter": 13,
+      "verse": 27,
+      "theme": "Equal Vision — Seeing the Imperishable dwelling equally in all"
+    },
+    {
+      "chapter": 14,
+      "verse": 22,
+      "theme": "Gunatita — Witnessing the play of the three Gunas undisturbed"
+    },
+    {
+      "chapter": 15,
+      "verse": 15,
+      "theme": "Source of Knowledge — Seated in all hearts, giving memory and wisdom"
+    },
+    {
+      "chapter": 16,
+      "verse": 21,
+      "theme": "Three Gates — Desire, anger, and greed lead to self-destruction"
+    },
+    {
+      "chapter": 17,
+      "verse": 3,
+      "theme": "Shraddha — A person is made by the quality of their faith"
+    },
+    {
+      "chapter": 18,
+      "verse": 66,
+      "theme": "Ultimate Assurance — Release fear and surrender wholeheartedly"
+    }
+  ]
+}
