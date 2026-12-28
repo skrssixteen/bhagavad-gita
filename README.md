@@ -1,42 +1,21 @@
-# Śrīmad Bhagavad Gītā — All 700 Shlokas & Crux
+# ☸︎ Śrīmad Bhagavad Gītā (श्रीमद्भगवद्गीता)
 
-A complete, offline-ready web reader, structured JSON dataset, and Python CLI covering all **18 chapters** and **700 shlokas** of the *Śrīmad Bhagavad Gītā* — with Sanskrit (Devanagari), IAST transliteration, English & Hindi translations, detailed explanations, and a distilled **Crux of the Gītā**.
+**Live Audio-Visual Library:** https://skrssixteen.github.io/bhagavad-gita/
+
+Curated & Presented by **Shubham Kumar Singh**, Assistant Professor, Department of Science & Humanities, S-VYASA Deemed to be University.
+
+An open-source, audio-visual digital library of all **18 chapters and 700 shlokas** of the *Śrīmad Bhagavad Gītā* in the Vedic Granthalaya format—featuring direct shloka jump (`2.47`, `18.66`), synthesized Sacred Tanpura drone with live waveform canvas, Sanskrit & multilingual Web Speech recitation, 9 Indian script transliterations, 32-language Crux & live translation, bilingual English & Hindi explanations, a JSON & CLI Playground, and a Python 3 CLI.
 
 ## Features
 
-- **Complete 18 Chapters / 700 Shlokas**: Devanagari Sanskrit, IAST transliteration, English & Hindi translations, and bilingual explanations.
-- **Crux of the Gītā**: Distilled single-sentence essence, 8 core philosophical pillars (*Nishkama Karma*, *Atman*, *Samatva*, *Swadharma*, *Three Yogas*, *Dhyana*, *Three Gunas*, *Saranagati*), and 18 signature verses (one per chapter).
-- **Zero-Dependency Web Reader (`index.html`)**: Instant client-side search (including `2.47` / `2:47` lookup), chapter switcher, bookmarks (`localStorage`), random shloka, copy-to-clipboard, language toggles, and Midnight-Gold / Parchment themes.
-- **Python 3 CLI (`scripts/gita_cli.py`)**: Read, search, pull a random verse, or view the Crux directly in your terminal.
-- **GitHub Pages Ready**: Simply enable GitHub Pages on the `main` branch root `/` to host the live interactive reader.
+- **All 18 Chapters & 700 Shlokas**: Devanagari Sanskrit, IAST transliteration, English & Hindi translations, and bilingual explanations (`data/gita_complete.json`, `data/chapters/chapter_01.json`–`chapter_18.json`).
+- **Direct Shloka Jump**: Jump directly to any verse (e.g., `2.47`, `4.7`, `18.66`) via the reader jump bar or dropdown.
+- **Audio-Visual Studio**: Synthesized Tanpura drone (selectable Shruti pitch & volume), live waveform canvas, shloka-by-shloka recitation, Focus Mode, and saved bookmarks.
+- **9 Indian Scripts & 32 Languages**: Live transliteration across Devanagari, Bengali/Assamese, Gujarati, Gurmukhi, Odia, Tamil, Telugu, Kannada, and Malayalam, plus on-demand translation across 22 Constitutional Indian Languages and 10 World Languages.
+- **Crux of the Gītā**: Distilled one-sentence essence, 8 core philosophical pillars, and 18 signature shlokas with one-click navigation.
 
-## Repository Structure
+## Python CLI
 
-```text
-bhagavad-gita/
-├── index.html              # Self-contained web app (GitHub Pages ready)
-├── data/
-│   ├── gita_complete.json  # All 18 chapters + 700 verses (EN/HI/SA/IAST + explanations)
-│   ├── chapters.json       # Chapter metadata & bilingual summaries
-│   ├── crux.json           # Core pillars & 18 essential verses
-│   └── chapters/           # Individual chapter_01.json ... chapter_18.json
-├── scripts/
-│   └── gita_cli.py         # Zero-dependency Python 3 CLI
-├── LICENSE                 # MIT License
-└── README.md
-```
-
-## Quick Start
-
-### 1. Web App (Local or GitHub Pages)
-Open `index.html` in any modern browser — no build step or server required.
-
-To publish live via **GitHub Pages**:
-1. Push this repository to GitHub.
-2. Go to **Settings → Pages → Build and deployment**.
-3. Set Source to **Deploy from a branch**, select `main` / `/ (root)`, and click **Save**.
-
-### 2. Python CLI
 ```bash
 python3 scripts/gita_cli.py verse 2.47 --explain
 python3 scripts/gita_cli.py chapter 2
@@ -44,7 +23,3 @@ python3 scripts/gita_cli.py search "karma" -n 5
 python3 scripts/gita_cli.py random
 python3 scripts/gita_cli.py crux
 ```
-
-## Data Attribution & License
-
-The structured Sanskrit, IAST, Hindi, and English verse dataset is sourced from [deepakrakshit/bhagavad-gita-dataset](https://github.com/deepakrakshit/bhagavad-gita-dataset) (MIT License). All code and curation in this repository are released under the **MIT License**.
